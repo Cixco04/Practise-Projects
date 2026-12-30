@@ -1,0 +1,101 @@
+:root {
+    --text-highlight: #7C19EE;
+    --accent: #F2EAFD;
+    --text-main: #20293A;
+    --text-accent: #394150;
+    --body-white: #FFFFFF;
+    --pending: #E5EAF0;
+    --pending2: #FAFAF9;
+    --raduis: 16px;
+    --shadow: rgba(85, 85, 85, 0.08);
+    --radius-small: 8px;
+}
+
+body {
+    font-family: "Sora", sans-serif;
+    font-style: normal;
+    font-optical-sizing: auto;
+    max-width: 1350px;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0 auto;
+    padding: 24px 16px;
+    background-color: var(--pending2);
+    color: var(--text-main);
+}
+
+.card {
+    border-radius: var(--raduis);
+    box-shadow: 8px 8px 20px 0px var(--shadow);
+    background-color: var(--body-white);
+    max-width: 368px;
+    overflow: hidden;
+}
+
+.card img {
+    border-radius: var(--raduis);
+    margin-top: 16px;
+    margin-left: 16px;
+    margin-right: 16px;
+
+}
+
+.card-body {
+    margin-top: 16px;
+    margin-left: 16px;
+    margin-right: 16px;
+    margin-bottom: 20px;
+}
+
+.card-body span {
+    display: inline-block;
+    border-radius: var(--raduis);
+    padding: 4px 16px;
+    background-color: var(--accent);
+    color: var(--text-highlight);
+    font-size: clamp(0.5625rem, 0.5385rem + 0.1026vw, 0.625rem);
+    font-weight: 700;
+    
+}
+
+.card-body h1 {
+    margin-top: 16px;
+    font-size: clamp(1rem, 0.9519rem + 0.2051vw, 1.125rem);
+    font-weight: 600;
+    margin-bottom: 6px;
+}
+
+.card-body p {
+    color: var(--text-accent);
+    font-size: clamp(0.8125rem, 0.7885rem + 0.1026vw, 0.875rem);
+    font-weight: 500;
+
+}
+
+.card-footer {
+    border: none;
+    border-top: solid 1px var(--pending);
+    padding-top: 20px;
+}
+
+.card-footer p {
+    color: var(--text-accent);
+    font-size: clamp(0.6875rem, 0.6635rem + 0.1026vw, 0.75rem);
+    font-weight: 400;
+    margin-left: 16px;
+    margin-right: 16px;
+    margin-bottom: 20px;
+
+}
+
+body > footer a {
+    text-decoration: none;
+    font-weight: 600;
+}
+
+body > footer a:hover {
+    text-decoration: underline;
+}
