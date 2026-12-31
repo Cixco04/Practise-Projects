@@ -1,0 +1,73 @@
+:root {
+    --bg-body: hsl(0, 0%, 100%);
+    --bg-card: hsl(212, 45%, 89%);
+    --main-text: hsl(218, 44%, 22%);
+    --text-small: hsl(216, 15%, 48%);
+    --main-radius: 20px;
+    --small-radius: 10px;
+    --fs-preset-1: clamp(1.125rem, 1.037rem + 0.376vw, 1.375rem);
+    --fs-preset-2: clamp(0.875rem, 0.853rem + 0.094vw, 0.9375rem);
+}
+
+body {
+    font-family: "Outfit", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    background-color: var(--bg-card);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content:space-around;
+    margin: 0 auto;
+    color: var(--main-text);
+    max-width: 1440px;
+    min-height: 100vh;
+}
+
+main {
+    padding: 16px 16px 40px;
+    background-color: var(--bg-body);
+    border-radius: var(--main-radius);
+    width: 100%;
+    max-width: 20rem;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    text-align: center;
+}
+
+.card img {
+    border-radius: var(--small-radius);
+    height: auto;
+}
+
+.card-footer {
+    display: flex;
+    padding-inline: 16px; 
+    flex-direction: column;
+    gap: 16px; 
+}
+
+.card-footer h1 {
+    font-size: var(--fs-preset-1);
+    font-weight: 700;
+    line-height: 120%;
+}
+
+.card-footer p {
+    font-size: var(--fs-preset-2);
+    font-weight: 400;
+    line-height: 140%;
+    color: var(--text-small);
+}
+
+body footer a {
+    text-decoration: none;
+}
+
+body footer a:hover {
+    text-decoration: underline;
+}
