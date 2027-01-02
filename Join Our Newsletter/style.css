@@ -68,7 +68,7 @@ form {
     justify-self: center;
     margin-inline: auto;
     padding: 1.5rem;
-    gap: 1.5rem;
+    gap: 16px;
     border-radius: var(--radius);
     background-color: var(--main-white);
     box-shadow: var(--box-shadow);
