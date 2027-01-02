@@ -1,12 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Subscribe to our newsletter to get the latest updates in your inbox.">
     <title>Join Our Newsletter</title>
 
-    <link rel="icon" href="https://fav.farm/📩">
+    <link rel="icon" href="assets/favicon.ico">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +16,27 @@
     <link rel="stylesheet" href="reset.css">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+    <main>
+        <section aria-label="newsletter-title">
+            <img src="assets/logo.svg" alt="Company name"/>
+            <h1 id="newsletter-title">Join our newsletter</h1>
+            <p>Keep up with our latest collections, exclusive deals, and special offers! We introduce a new collection
+                every week, so stay tuned to snag the hottest items just for you.</p>
+            <form action="#" method="post">
+                <label class="visually-hidden" for="email">Email address</label>
+                <input type="email" name="email" id="email" placeholder="Enter your email address" autocomplete="email"
+                    aria-describedby="privacy-note" required />
+                <button type="submit">Subscribe now</button>
+                <p id="privacy-note">Your email is 100% confidential and wont't send you any spam</p>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>Coded by <a href="https://github.com/cixco04">DevCixco</a> | Challenge by <a href="https://devChallenges.io"
+                target="_blank" rel="noopener noreferrer">devChallenges.io.</a></p>
+    </footer>
 </body>
+
 </html>
